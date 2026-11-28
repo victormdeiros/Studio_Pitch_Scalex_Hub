@@ -1,42 +1,36 @@
 import capa from './slides-resumo/01-capa.mjs';
-import hoje from './slides-resumo/02-hoje.mjs';
-import origem from './slides-resumo/03-origem.mjs';
-import problema from './slides-resumo/04-problema.mjs';
-import virada from './slides-resumo/05-virada.mjs';
-import problemaFluxo from './slides-resumo/06-problema-fluxo.mjs';
-import problemaFerramentas from './slides-resumo/07-problema-ferramentas.mjs';
-import solucaoFluxo from './slides-resumo/08-solucao-fluxo.mjs';
-import solucaoFerramentas from './slides-resumo/09-solucao-ferramentas.mjs';
-import transformacao from './slides-resumo/10-transformacao.mjs';
-import plataforma from './slides-resumo/11-plataforma.mjs';
-import mercado from './slides-resumo/12-mercado.mjs';
-import concorrencia from './slides-resumo/13-concorrencia.mjs';
-import tracao from './slides-resumo/14-tracao.mjs';
+import problema from './slides-resumo/07-problema-ferramentas.mjs';
+import solucao from './slides-resumo/09-solucao-ferramentas.mjs';
+import frentes from './slides-resumo/10-frentes.mjs';
+import revendedores from './slides-resumo/11-revendedores.mjs';
+import revendedoresDiferenciais from './slides-resumo/12-revendedores-diferenciais.mjs';
+import enterprise from './slides-resumo/13-enterprise.mjs';
+import enterpriseConfianca from './slides-resumo/14-enterprise-confianca.mjs';
+import trajetoria from './slides-resumo/15-trajetoria.mjs';
 import fechamento from './slides-resumo/18-fechamento.mjs';
 
-/* Pitch resumido: o que somos → origem → problema → solução → modelo de parceiros → mercado → tração → convite comercial. */
+/* Pitch de 3 minutos para batalha de startups:
+   quem somos → problema → solução → duas frentes → revendedores → enterprise → trajetória → convite.
+   Uma tecnologia. Duas frentes de mercado. Um único propósito. */
 const sequencia=[
-  capa,
-  hoje,
-  origem,
-  problema,
-  virada,
-  problemaFluxo,
-  problemaFerramentas,
-  solucaoFluxo,
-  solucaoFerramentas,
-  transformacao,
-  plataforma,
-  mercado,
-  concorrencia,
-  tracao,
-  fechamento
-];
+  capa,                     // 10s
+  problema,                 // 20s
+  solucao,                  // 20s
+  frentes,                  // 10s
+  revendedores,             // 25s
+  revendedoresDiferenciais, // 20s
+  enterprise,               // 20s
+  enterpriseConfianca,      // 25s
+  trajetoria,               // 20s
+  fechamento                // 10s
+];                          // 180s
 
-// Em cada slide, a primeira nota é o tempo alvo e a segunda é a fala; as demais são apoio para perguntas.
+// Em cada slide, a primeira nota é o tempo alvo e a segunda é a fala, em tópicos (lista) para o painel do apresentador;
+// as demais são apoio para perguntas. Os tópicos saem com "• " e viram marcadores no painel e no PDF de notas.
 // A numeração segue a posição na sequência.
 export const slides=sequencia.map((slide,i)=>{
   const [tempo,...resto]=slide.notes;
   const [fala,...apoio]=resto.filter(note=>note!=='ABERTURA');
-  return {...slide,number:slide.number?String(i+1).padStart(2,'0'):'',notes:[tempo,'ROTEIRO FALADO',fala,...(apoio.length?['APOIO PARA PERGUNTAS · FORA DO TEMPO DO PITCH',...apoio]:[])]};
+  const roteiro=Array.isArray(fala)?fala.map(t=>'• '+t):[fala];
+  return {...slide,number:slide.number?String(i+1).padStart(2,'0'):'',notes:[tempo,'ROTEIRO FALADO',...roteiro,...(apoio.length?['APOIO PARA PERGUNTAS · FORA DO TEMPO DO PITCH',...apoio]:[])]};
 });

@@ -1,19 +1,24 @@
-// Slide 7 do pitch: a solução do problema 2 — as ferramentas convergem para uma plataforma.
+// Slide 3 do pitch: a solução e a proposta de valor — as ferramentas convergem para um único ecossistema.
 export default {
   id:'resumo-solucao-ferramentas',
-  title:'Solução 2: uma única plataforma, mais eficiência e adesão.',
+  title:'Um único ecossistema de IA para operar e escalar.',
   theme:'dark',
-  number:'07',
+  number:'03',
   notes:[
-    'TEMPO ALVO: 15 segundos',
-    'A ScaleX Hub integra automação, inteligência artificial, comunicação e gestão em uma experiência unificada. Os benefícios: menos dependência de ferramentas descentralizadas, adoção mais fácil pelos usuários, processos e informações centralizados, mais eficiência operacional e melhor experiência de atendimento. Não basta automatizar. A tecnologia precisa fazer parte da rotina das pessoas.'
+    'TEMPO ALVO: 20 segundos',
+    [
+      '10 ferramentas → 1 ecossistema',
+      'Comercial + atendimento + automação + IA',
+      'Fácil de implantar e de usar → adesão real',
+      'Centralize. Execute. Scale.'
+    ]
   ],
   html:`
     <div class="rsp">
       <header class="rsp-head">
-        <p class="kicker rv" style="--d:0"><span class="k-line"></span><svg class="ico" aria-hidden="true"><use href="#i-layers"></use></svg>Solução 02</p>
-        <h2 class="rsp-title rv" style="--d:1">Uma única plataforma. <span class="grad-text">Mais eficiência e adesão.</span></h2>
-        <p class="rsp-sub rv" style="--d:2">Automação, IA, comunicação e gestão em uma experiência unificada.</p>
+        <p class="kicker rv" style="--d:0"><span class="k-line"></span><svg class="ico" aria-hidden="true"><use href="#i-layers"></use></svg>Solução · proposta de valor</p>
+        <h2 class="rsp-title rv" style="--d:1">Um único ecossistema. <span class="grad-text">Centralize. Execute. Scale.</span></h2>
+        <p class="rsp-sub rv" style="--d:2">Comercial, atendimento, automações e inteligência artificial em uma só tecnologia.</p>
       </header>
 
       <div class="rsp-stage">
@@ -82,6 +87,6 @@ export default {
         <span class="rsp-ghost right rv" style="--d:8" aria-hidden="true">1 plataforma</span>
       </div>
 
-      <p class="rsp-takeaway rv" style="--d:8">Não basta automatizar. <span>A tecnologia precisa fazer parte da rotina das pessoas.</span></p>
+      <p class="rsp-takeaway rv" style="--d:8">Não entregamos ferramentas soltas. <span>Entregamos tecnologia integrada para operar com IA.</span></p>
     </div>`
 };

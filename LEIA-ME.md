@@ -3,7 +3,7 @@
 Apresentações em código, com identidade ScaleX Hub e direção de arte autoral. O site tem duas rotas:
 
 - **`/`** — apresentação completa, com 20 slides, para o investidor ver com calma.
-- **`/resumo/`** — pitch resumido, com 18 slides de frases de impacto, na direção de arte da apresentação completa.
+- **`/resumo/`** — pitch de 3 minutos para batalha de startups, com 10 slides para clientes, parceiros e grandes empresas: uma tecnologia, duas frentes de mercado (revendedores e enterprise), um único propósito. Sem valores financeiros nem captação.
 
 Reordene slides, edite textos e ajuste cores e posições direto no navegador; o resultado é publicado em `content.json` (na completa) ou `resumo/content.json` (no resumo), no próprio repositório, e o GitHub Pages atualiza as duas rotas.
 
@@ -33,12 +33,12 @@ As senhas são definidas como hashes SHA-256 em `src/gate.js`. Para trocar uma s
 - **Home / End** vão ao primeiro ou ao último slide.
 - **F** ou **Tela cheia** abre a escolha do modo de apresentação; **G** abre a visão geral; **?** abre a ajuda.
 - **Projetor duplicado:** a mesma imagem nas duas telas; o slide abre em tela cheia.
-- **Projetor espelhado:** os slides abrem em outra janela, para arrastar ao projetor e colocar em tela cheia; a tela do apresentador mostra o cronômetro regressivo com o tempo limite definido, o slide atual, o próximo e a fala em letras grandes (a roda do mouse rola a fala com o cursor em qualquer ponto da tela; **A−/A+** ajustam o tamanho). O cronômetro começa ao sair do primeiro slide (**T** inicia ou pausa), fica âmbar no trecho final e vermelho ao estourar o tempo. As duas janelas navegam juntas. O navegador precisa permitir pop-ups do site.
+- **Projetor espelhado:** os slides abrem em outra janela, para arrastar ao projetor e colocar em tela cheia; a tela do apresentador mostra o cronômetro regressivo com o tempo limite definido, o slide atual, o próximo e a fala em letras grandes (a roda do mouse rola a fala com o cursor em qualquer ponto da tela; **A−/A+** ajustam o tamanho). No resumo, a fala aparece em tópicos curtos, com o tempo alvo de cada slide no topo, e o limite sugerido é de 3 minutos. O cronômetro começa ao sair do primeiro slide (**T** inicia ou pausa), fica âmbar no trecho final e vermelho ao estourar o tempo. As duas janelas navegam juntas. O navegador precisa permitir pop-ups do site.
 - **Leitura** mostra o conteúdo do slide em formato de artigo, com as notas do apresentador.
 - **PDF** (ou **P**) abre a exportação: um slide por página em 16:9, com opção de incluir as notas do apresentador. Na janela do navegador, escolha **Salvar como PDF**.
-- **Uso do aporte** (nas duas versões): passe o mouse, toque ou use Tab e Enter nas três frentes para detalhar a alocação.
+- **Uso do aporte** (na completa): passe o mouse, toque ou use Tab e Enter nas três frentes para detalhar a alocação.
 
-A interface desaparece durante a apresentação em tela cheia e reaparece ao passar o mouse na parte inferior. Os slides têm entrada em camadas, contadores, gráficos animados, redes desenhadas e parallax sutil de acordo com o movimento do mouse. A abertura usa uma transição de impacto: o símbolo da capa atravessa a tela, cresce e abre o resumo no slide 2. No resumo, cada problema tem uma solução correspondente: os blocos do Flow Builder e as dez ferramentas convergem para o símbolo e para a interface de ativação. As demais trocas usam foco, profundidade e uma varredura de luz; na passagem da fragmentação para a concorrência, as dez ferramentas convergem para o símbolo ScaleX antes de a leitura competitiva aparecer.
+A interface desaparece durante a apresentação em tela cheia e reaparece ao passar o mouse na parte inferior. Os slides têm entrada em camadas, contadores, gráficos animados, redes desenhadas e parallax sutil de acordo com o movimento do mouse. No resumo, o problema das dez ferramentas fragmentadas tem a solução correspondente logo em seguida: as ferramentas convergem para o símbolo e para a interface do ecossistema. As demais trocas usam foco, profundidade e uma varredura de luz; na passagem da fragmentação para a concorrência, as dez ferramentas convergem para o símbolo ScaleX antes de a leitura competitiva aparecer.
 
 ## Editar no navegador
 
@@ -102,6 +102,7 @@ O arquivo sai em **dist/ScaleX-Hub-Apresentacao.pdf**, com os 20 slides em 16:9 
 | `src/decks.mjs` | Rotas, títulos e sequência do pitch resumido |
 | `src/slides-resumo.mjs` | Sequência do pitch resumido |
 | `src/slides-resumo/` | Cenas próprias do pitch resumido |
+| `src/styles/resumo.css`, `src/resumo-presenter.js` | Estilos e painel do apresentador (fala em tópicos) exclusivos do resumo; entram só em `resumo/index.html` |
 | `src/styles/theme.css` | Direção de arte: paleta, tipografia, atmosfera, layouts e animações de cada cena |
 | `src/styles/base.css` | Palco, chrome, navegação, leitura, responsividade e impressão |
 | `src/runtime.js` | Navegação, transições, contadores, parallax, leitura, atalhos e aplicação do `content.json` |

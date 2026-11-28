@@ -28,7 +28,13 @@ export const decks=[
     editable:true,
     contentPath:'content.json',
     publishPath:'resumo/content.json',
-    applyOrder:true
+    applyOrder:true,
+    extraStyles:['src/styles/resumo.css'],
+    extraScripts:['src/resumo-presenter.js'],
+    shellText:[
+      ['<h1 id="gate-title">Apresentação para investidores</h1>','<h1 id="gate-title">Pitch ScaleX Hub</h1>'],
+      ['<span>Entrada do investidor</span>','<span></span>']
+    ]
   }
 ];
 

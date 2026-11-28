@@ -31,7 +31,9 @@ export async function build(){
       const chrome=s.plain?'':`<header class="s-top"><img class="s-logo" src="${logo}" alt="ScaleX Hub"></header>${s.number?`<span class="s-num" aria-hidden="true">${esc(s.number)}</span>`:''}`;
       return `<!-- SLIDE ${i+1}: ${esc(s.title)} -->\n<section id="${s.id}" class="slide ${s.theme} scene-${i+1}${i===0?' active':''}" data-title="${esc(s.title)}" aria-label="Slide ${i+1} de ${deck.slides.length}: ${esc(s.title)}" aria-hidden="${i!==0}"><div class="slide-canvas">${chrome}${s.html}</div><template class="speaker-notes">${s.notes.map(p=>'<p>'+esc(p)+'</p>').join('')}</template></section>`;
     }).join('\n');
-    let html=shell
+    // Trocas de texto do shell válidas só para um deck (ex.: a tela de senha do resumo).
+    const page=(deck.shellText||[]).reduce((out,[from,to])=>out.replace(from,()=>to),shell);
+    let html=page
       .replace('<!-- SLIDES -->',()=>sections)
       .replaceAll('<!-- DECK_ID -->',()=>deck.id)
       .replaceAll('<!-- DECK_EDITABLE -->',()=>String(deck.editable!==false))
@@ -44,12 +46,15 @@ export async function build(){
       .replaceAll('<!-- DECK_SWITCH_HREF -->',()=>deck.switchHref)
       .replaceAll('<!-- DECK_SWITCH_LABEL -->',()=>deck.switchLabel)
       .replaceAll('<!-- SLIDE_COUNT -->',()=>String(deck.slides.length));
-    let css=base+'\n'+theme+'\n'+editor+'\n'+gateCss;
+    // Estilos e scripts próprios de um deck (ex.: o resumo) entram só no HTML dele.
+    const extraCss=await Promise.all((deck.extraStyles||[]).map(readSource));
+    const extraJs=await Promise.all((deck.extraScripts||[]).map(readSource));
+    let css=[base,theme,editor,gateCss,...extraCss].join('\n');
     const inlined=await inline(html,css);html=inlined.html;css=inlined.css;
     html=html.replace('<!-- STYLES -->',()=>'<style id="presentation-styles">\n'+css+'\n</style>');
     html=html.replace('<!-- CONTENT -->',()=>'<script id="embedded-content" type="application/json">'+JSON.stringify(content).replace(/</g,'\\u003c')+'</script>');
     html=html.replace('<!-- GATE -->',()=>'<script id="presentation-gate">\n'+gateJs+'\n</script>');
-    html=html.replace('<!-- SCRIPT -->',()=>'<script id="presentation-runtime">\n'+js+'\n</script>');
+    html=html.replace('<!-- SCRIPT -->',()=>'<script id="presentation-runtime">\n'+js+'\n</script>'+extraJs.map((code,i)=>'\n<script id="deck-script-'+(i+1)+'">\n'+code+'\n</script>').join(''));
     if(deck.editable){html=html.replace('<!-- EDITOR -->',()=>'<script id="presentation-editor">\n'+editorJs+'\n</script>');}
     else{html=html.replace('<!-- EDITOR -->','');}
     const target=path.join(root,deck.slug||'', 'index.html');

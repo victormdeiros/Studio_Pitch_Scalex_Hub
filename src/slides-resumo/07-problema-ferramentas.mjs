@@ -1,18 +1,25 @@
-// Slide 5 do pitch: o problema das ferramentas descentralizadas.
+// Slide 2 do pitch: o problema de mercado — operações fragmentadas em ferramentas isoladas.
 export default {
   id:'resumo-problema-ferramentas',
-  title:'Problema 2: ferramentas fragmentadas, custos multiplicados.',
+  title:'Operações fragmentadas, custos multiplicados.',
   theme:'dark',
-  number:'05',
+  number:'02',
   notes:[
-    'TEMPO ALVO: 15 segundos',
-    'Onde o cliente perdia mais dinheiro? Para operar uma única jornada de atendimento, as empresas precisavam contratar e utilizar diversas ferramentas. As consequências: múltiplas assinaturas de software, informações e processos descentralizados, baixa adesão dos colaboradores e desperdício de investimento em ferramentas pouco utilizadas. O problema não era apenas contratar ferramentas. Era fazer com que as pessoas realmente as utilizassem.'
+    'TEMPO ALVO: 20 segundos',
+    [
+      'Uma jornada = até 10 ferramentas',
+      'Cada uma: login, assinatura, dados próprios',
+      'Resultado: custo alto e baixa adesão',
+      'Agências: implantar é lento e caro',
+      'Empresas: sem visão única da operação'
+    ],
+    'As ferramentas citadas são exemplos de categorias usadas no mercado; não são concorrentes diretos nem indicam avaliação de qualidade.'
   ],
   html:`
     <div class="rpt">
       <header class="rpt-head">
-        <p class="kicker rv" style="--d:0"><span class="k-line"></span><svg class="ico" aria-hidden="true"><use href="#i-grid"></use></svg>Problema 02 — Onde o cliente perdia mais dinheiro?</p>
-        <h2 class="rpt-title rv" style="--d:1">Ferramentas fragmentadas, <span class="grad-text">custos multiplicados.</span></h2>
+        <p class="kicker rv" style="--d:0"><span class="k-line"></span><svg class="ico" aria-hidden="true"><use href="#i-grid"></use></svg>Problema de mercado</p>
+        <h2 class="rpt-title rv" style="--d:1">Operações fragmentadas, <span class="grad-text">custos multiplicados.</span></h2>
       </header>
 
       <div class="rpt-board rv" style="--d:2">
@@ -88,9 +95,9 @@ export default {
         <span><svg class="ico" aria-hidden="true"><use href="#i-banknote"></use></svg>Múltiplas assinaturas</span>
         <span><svg class="ico" aria-hidden="true"><use href="#i-grid"></use></svg>Dados descentralizados</span>
         <span><svg class="ico" aria-hidden="true"><use href="#i-users"></use></svg>Baixa adesão</span>
-        <span><svg class="ico" aria-hidden="true"><use href="#i-trend-down"></use></svg>Investimento desperdiçado</span>
+        <span><svg class="ico" aria-hidden="true"><use href="#i-trend-down"></use></svg>Ferramentas subutilizadas</span>
       </div>
 
-      <p class="rpt-takeaway rv" style="--d:9">O problema não era apenas contratar ferramentas. <span>Era fazer com que as pessoas realmente as utilizassem.</span></p>
+      <p class="rpt-takeaway rv" style="--d:9">Muita ferramenta, pouca adesão. <span>E nenhuma visão única da operação.</span></p>
     </div>`
 };
