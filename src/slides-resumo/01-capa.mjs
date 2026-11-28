@@ -2,7 +2,8 @@
 import base from '../slides/01-capa.mjs';
 
 const html=base.html
-  .replace('A tecnologia por trás de <span class="grad-text">quem vende tecnologia.</span>','Plataforma SaaS própria <span class="grad-text">e white-label.</span>')
+  .replace('class="cover-title rv"','class="cover-title btk-title rv"')
+  .replace('A tecnologia por trás de <span class="grad-text">quem vende tecnologia.</span>','Plataforma própria que entrega centralidade das ferramentas comerciais e possibilidade de revenda <span class="grad-text">com a marca do revendedor.</span>')
   .replace('<p class="cover-sub rv" style="--d:2">Apresentação para investidores</p>',`<div class="btk-fronts rv" style="--d:2">
           <p><b>Para quem precisa escalar</b> automação de atendimento: tecnologia com um ecossistema comercial integrado.</p>
           <p><b>Para grandes empresas:</b> um sistema comercial integrado, com IA.</p>
@@ -13,13 +14,14 @@ const html=base.html
 export default {
   ...base,
   id:'resumo-capa',
-  title:'Plataforma SaaS própria e white-label.',
+  title:'Plataforma própria que entrega centralidade das ferramentas comerciais e possibilidade de revenda com a marca do revendedor.',
   notes:[
     'TEMPO ALVO: 10 segundos',
     'ABERTURA',
     [
       'Victor · fundador da ScaleX Hub',
-      'Plataforma SaaS própria e white-label',
+      'Plataforma própria: centralidade das ferramentas comerciais',
+      'Revenda com a marca do revendedor',
       'Para quem escala automação de atendimento',
       'Para grandes empresas: sistema comercial integrado'
     ]

@@ -222,3 +222,6 @@
 .btc-ready i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,#10b981,#22d3ee)}
 .btc-ready .ico{width:14px;height:14px;color:#fff}
 .btc-ready b{font-size:15px;letter-spacing:-.02em;color:#fff}
+
+/* Capa · título longo de posicionamento, em corpo menor que o da completa. */
+.cover-title.btk-title{font-size:42px;line-height:1.08;letter-spacing:-.045em;max-width:700px}
