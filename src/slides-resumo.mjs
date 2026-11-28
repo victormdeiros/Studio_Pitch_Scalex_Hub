@@ -12,12 +12,9 @@ import plataforma from './slides-resumo/11-plataforma.mjs';
 import mercado from './slides-resumo/12-mercado.mjs';
 import concorrencia from './slides-resumo/13-concorrencia.mjs';
 import tracao from './slides-resumo/14-tracao.mjs';
-import escala from './slides-resumo/15-escala.mjs';
-import investidor from './slides-resumo/16-investidor.mjs';
-import destinacao from './slides-resumo/17-destinacao.mjs';
 import fechamento from './slides-resumo/18-fechamento.mjs';
 
-/* Pitch resumido: o que somos → origem → problema → solução → modelo de parceiros → mercado → tração → rodada. */
+/* Pitch resumido: o que somos → origem → problema → solução → modelo de parceiros → mercado → tração → convite comercial. */
 const sequencia=[
   capa,
   hoje,
@@ -33,9 +30,6 @@ const sequencia=[
   mercado,
   concorrencia,
   tracao,
-  escala,
-  investidor,
-  destinacao,
   fechamento
 ];
 
