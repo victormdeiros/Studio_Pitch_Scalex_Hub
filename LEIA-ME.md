@@ -3,7 +3,7 @@
 Apresentações em código, com identidade ScaleX Hub e direção de arte autoral. O site tem duas rotas:
 
 - **`/`** — apresentação completa, com 20 slides, para o investidor ver com calma.
-- **`/resumo/`** — pitch de 3 minutos para batalha de startups, com 10 slides (mais 2 extras) para clientes, parceiros e grandes empresas: uma tecnologia, duas frentes de mercado (revendedores e enterprise), um único propósito. Depois do fechamento há dois slides extras, fora dos 3 minutos, para usar só se sobrar tempo: o quadro da concorrência e os diferenciais da ScaleX. Sem valores financeiros nem captação.
+- **`/resumo/`** — pitch de 3 minutos para batalha de startups, com 10 slides (mais 1 extra) para clientes, parceiros e grandes empresas: uma tecnologia, duas frentes de mercado (revendedores e enterprise), um único propósito. Depois do fechamento há um slide extra, fora dos 3 minutos, para usar só se sobrar tempo: o quadro da concorrência. Sem valores financeiros nem captação.
 
 Reordene slides, edite textos e ajuste cores e posições direto no navegador; o resultado é publicado em `content.json` (na completa) ou `resumo/content.json` (no resumo), no próprio repositório, e o GitHub Pages atualiza as duas rotas.
 

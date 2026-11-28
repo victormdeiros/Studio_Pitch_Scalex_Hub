@@ -20,6 +20,7 @@ export default {
       'Comercial, pessoas e dados integrados',
       'Atendimento e suporte interno automatizados',
       'Híbrido (pessoas + IA) ou 100% IA',
+      'Economia financeira · dados centralizados · mais adesão',
       'Não é ferramenta: é operação transformada'
     ]
   ],
@@ -60,6 +61,11 @@ export default {
           </div>
           <div><b>Integralmente por IA</b><p>Atendimento e assistência automatizados, quando adequado à operação.</p></div>
         </article>
+        <div class="bte-gains">
+          <span class="rv" style="--d:7"><svg class="ico" aria-hidden="true"><use href="#i-banknote"></use></svg>Economia financeira</span>
+          <span class="rv" style="--d:7"><svg class="ico" aria-hidden="true"><use href="#i-database"></use></svg>Centralidade dos dados</span>
+          <span class="wide rv" style="--d:8"><svg class="ico" aria-hidden="true"><use href="#i-users"></use></svg>Maior adesão dos usuários<em>plataforma hiperpersonalizada</em></span>
+        </div>
       </aside>
 
       <p class="bt-takeaway rv" style="--d:8">Não fornecemos apenas ferramentas de IA. <span>Transformamos operações corporativas.</span></p>

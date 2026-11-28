@@ -9,11 +9,13 @@ export default {
     [
       'Segurança jurídica e governança',
       'Proteção de dados · IA responsável',
-      'Parceiro AWS e Oracle · também Azure',
+      'Parceiro AWS e Oracle · também GCP',
       'Projetos sob medida',
+      'Prontos para grandes empresas · consultoria com o CESAR',
       'Centralizar, organizar, automatizar com segurança'
     ],
-    'Trabalhamos exclusivamente com grandes provedores de nuvem: somos parceiros AWS e Oracle (OCI) e também operamos em Microsoft Azure.'
+    'Trabalhamos exclusivamente com grandes provedores de nuvem: somos parceiros AWS e Oracle (OCI) e também operamos em Google Cloud (GCP).',
+    'Estamos prontos para atender grandes empresas, principalmente depois da consultoria da qual o CESAR participou.'
   ],
   html:`
     <div class="btc">
@@ -41,7 +43,7 @@ export default {
           <div class="btc-clouds">
             <span class="rv" style="--d:4"><b>AWS</b><small>Amazon Web Services</small></span>
             <span class="rv" style="--d:5"><b>OCI</b><small>Oracle Cloud Infrastructure</small></span>
-            <span class="rv" style="--d:6"><b>Azure</b><small>Microsoft Azure</small></span>
+            <span class="rv" style="--d:6"><b>GCP</b><small>Google Cloud Platform</small></span>
           </div>
           <div class="btc-qual">
             <i>Segurança</i><i>Disponibilidade</i><i>Desempenho</i><i>Escalabilidade</i>
@@ -60,7 +62,9 @@ export default {
         </article>
       </div>
 
-      <div class="btd-out rv" style="--d:7">
+      <p class="btc-ready rv" style="--d:7"><i><svg class="ico" aria-hidden="true"><use href="#i-check"></use></svg></i><b>Prontos para atender grandes empresas</b>após a consultoria com participação do CESAR</p>
+
+      <div class="btd-out rv" style="--d:8">
         <span>Para grandes empresas</span>
         <b><svg class="ico" aria-hidden="true"><use href="#i-grid"></use></svg>Centralizar</b>
         <b><svg class="ico" aria-hidden="true"><use href="#i-check"></use></svg>Organizar</b>

@@ -210,5 +210,15 @@
 .presenter-notes p.topic::before{content:'';position:absolute;left:.1em;top:.5em;width:.42em;height:.42em;border-radius:50%;background:linear-gradient(135deg,#6d7cff,#c084fc 55%,#22d3ee);box-shadow:0 0 .5em #8b5cf6aa}
 .presenter-notes p.topic{font-size:calc(var(--notes-size,34px)*.82)}
 
-/* Extra · diferenciais: sem o quadro de custo da completa, o bloco de tecnologia ocupa a largura toda. */
-.btx-dif .dif-bottom{grid-template-columns:1fr}
+/* Enterprise · ganhos da tecnologia integrada, abaixo dos modos de operação. */
+.bte-gains{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.bte-gains span{display:flex;align-items:center;gap:8px;white-space:nowrap;padding:9px 14px;border:1px solid #22d3ee40;border-radius:999px;background:#22d3ee12;font-size:13px;font-weight:700;letter-spacing:-.01em;color:#e0f2fe}
+.bte-gains span.wide{flex-basis:100%}
+.bte-gains .ico{width:15px;height:15px;flex:none;color:#67e8f9}
+.bte-gains em{margin-left:auto;font-style:normal;font-size:9.5px;letter-spacing:.05em;text-transform:uppercase;color:#a5f3fc}
+
+/* Enterprise · confiança: selo de prontidão para grandes empresas. */
+.btc-ready{position:absolute;left:70px;top:566px;display:flex;align-items:center;gap:12px;margin:0;padding:8px 18px 8px 8px;border:1px solid #34d39955;border-radius:999px;background:linear-gradient(90deg,#10b98124,#22d3ee12);font-size:13px;color:#a7f3d0}
+.btc-ready i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,#10b981,#22d3ee)}
+.btc-ready .ico{width:14px;height:14px;color:#fff}
+.btc-ready b{font-size:15px;letter-spacing:-.02em;color:#fff}
