@@ -21,12 +21,13 @@ export default {
   theme:'dark',
   number:'05',
   notes:[
-    'TEMPO ALVO: 25 segundos',
+    'TEMPO ALVO: 30 segundos',
     [
       'Frente principal: quem vende IA',
       'Agências, consultorias, profissionais de IA',
       'Levam a advocacia, imóveis, hotéis, clínicas…',
       'Um revendedor → muitas empresas',
+      'Com a marca deles, sem programar',
       'Nós escalamos a tecnologia; eles, as soluções'
     ],
     'Público direto: agências de automação, agências de marketing, consultorias de tecnologia e empresas e profissionais que comercializam e implementam soluções de IA. Público indireto: as empresas atendidas pelos revendedores. Os nichos são exemplos, não uma lista fechada.'

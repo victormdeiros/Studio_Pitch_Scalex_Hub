@@ -3,7 +3,6 @@ import problema from './slides-resumo/07-problema-ferramentas.mjs';
 import solucao from './slides-resumo/09-solucao-ferramentas.mjs';
 import frentes from './slides-resumo/10-frentes.mjs';
 import revendedores from './slides-resumo/11-revendedores.mjs';
-import revendedoresDiferenciais from './slides-resumo/12-revendedores-diferenciais.mjs';
 import enterprise from './slides-resumo/13-enterprise.mjs';
 import enterpriseConfianca from './slides-resumo/14-enterprise-confianca.mjs';
 import trajetoria from './slides-resumo/15-trajetoria.mjs';
@@ -18,12 +17,11 @@ const sequencia=[
   problema,                 // 30s
   solucao,                  // 25s
   frentes,                  // 10s
-  revendedores,             // 25s
-  revendedoresDiferenciais, // 20s
+  revendedores,             // 30s
   enterprise,               // 20s
   enterpriseConfianca,      // 20s
   trajetoria,               // 10s
-  fechamento,               // 10s → 180s
+  fechamento,               // 10s → 165s (15s de folga)
   // Extra depois do fechamento, fora dos 3 minutos: só se sobrar tempo.
   extraConcorrencia
 ];
