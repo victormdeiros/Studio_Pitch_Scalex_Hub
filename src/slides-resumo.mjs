@@ -1,7 +1,6 @@
 import capa from './slides-resumo/01-capa.mjs';
 import problema from './slides-resumo/07-problema-ferramentas.mjs';
 import solucao from './slides-resumo/09-solucao-ferramentas.mjs';
-import frentes from './slides-resumo/10-frentes.mjs';
 import revendedores from './slides-resumo/11-revendedores.mjs';
 import enterprise from './slides-resumo/13-enterprise.mjs';
 import enterpriseConfianca from './slides-resumo/14-enterprise-confianca.mjs';
@@ -10,18 +9,17 @@ import fechamento from './slides-resumo/18-fechamento.mjs';
 import extraConcorrencia from './slides-resumo/19-extra-concorrencia.mjs';
 
 /* Pitch de 3 minutos para batalha de startups:
-   quem somos → a dor que vivemos → solução → duas frentes → revendedores → enterprise → hoje → convite.
+   quem somos → a dor que vivemos → solução → revendedores → enterprise → hoje → convite.
    Uma tecnologia. Duas frentes de mercado. Um único propósito. */
 const sequencia=[
   capa,                     // 10s
   problema,                 // 30s
   solucao,                  // 25s
-  frentes,                  // 10s
   revendedores,             // 30s
   enterprise,               // 20s
   enterpriseConfianca,      // 20s
   trajetoria,               // 10s
-  fechamento,               // 10s → 165s (15s de folga)
+  fechamento,               // 10s → 155s (25s de folga)
   // Extra depois do fechamento, fora dos 3 minutos: só se sobrar tempo.
   extraConcorrencia
 ];
