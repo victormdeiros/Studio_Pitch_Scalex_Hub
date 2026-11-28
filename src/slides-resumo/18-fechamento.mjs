@@ -1,16 +1,16 @@
-// Slide 10 do pitch resumido: encerramento — as duas frentes ligadas ao posicionamento da marca.
+// Slide 10 do pitch resumido: encerramento — quem vai ser dono da infraestrutura de atendimento por IA.
 import base from '../slides/17-fechamento.mjs';
 
 export default {
   ...base,
   id: 'resumo-fechamento',
-  title: 'Centralize. Execute. Scale.',
+  title: 'A infraestrutura da automação de atendimento por IA vai ter dono.',
   notes: [
     'TEMPO ALVO: 10 segundos',
     [
-      'Revendedores: portfólio e escala',
-      'Empresas: centralizar com segurança',
-      'Centralize. Execute. Scale.',
+      'Essa infraestrutura vai ter dono',
+      'E você pode ser um deles',
+      'Revendedores e grandes empresas',
       'Vamos conversar?'
     ],
     'Convite para conhecer a plataforma e conversar sobre revenda, parceria ou implantação enterprise.'
@@ -18,7 +18,7 @@ export default {
   html: `
     <div class="s11-content s11-invite">
       <p class="kicker rv" style="--d:0"><span class="k-line"></span><svg class="ico" aria-hidden="true"><use href="#i-arrow"></use></svg>Para revendedores e grandes empresas</p>
-      <h1 class="display rv" style="--d:1">Uma tecnologia. Duas frentes.<br><span class="grad-text">Um único propósito.</span></h1>
+      <h1 class="display btz-final rv" style="--d:1">A infraestrutura da automação de atendimento por IA vai ter dono.<br><span class="grad-text">E você pode ser um deles.</span></h1>
       <div class="btz-fronts rv" style="--d:2">
         <span><b>Revendedores</b>ampliar portfólio, acelerar e escalar</span>
         <span><b>Enterprise</b>centralizar e automatizar com segurança</span>

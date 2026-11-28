@@ -10,7 +10,7 @@ const nodes=[
 
 export default {
   id:'resumo-enterprise',
-  title:'Enterprise: tecnologia integrada para transformar grandes operações.',
+  title:'Enterprise: a operação inteira, integrada.',
   theme:'dark',
   number:'07',
   notes:[
@@ -28,7 +28,7 @@ export default {
     <div class="bte">
       <header class="bt-head">
         <p class="kicker rv" style="--d:0"><span class="k-line"></span><svg class="ico" aria-hidden="true"><use href="#i-building"></use></svg>Frente 2 · Enterprise · organizações com +300 usuários</p>
-        <h2 class="bt-title rv" style="--d:1">Tecnologia integrada para <span class="grad-text">transformar grandes operações.</span></h2>
+        <h2 class="bt-title rv" style="--d:1">A operação inteira, <span class="grad-text">integrada.</span></h2>
       </header>
 
       <div class="bte-map">

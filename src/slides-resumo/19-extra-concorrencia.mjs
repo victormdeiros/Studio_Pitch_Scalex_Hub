@@ -9,7 +9,7 @@ const rows=[
 
 export default {
   id:'resumo-extra-concorrencia',
-  title:'Os concorrentes diretos validam a demanda.',
+  title:'A demanda já existe.',
   theme:'dark',
   number:'11',
   notes:[
@@ -28,7 +28,7 @@ export default {
     <div class="comp cmp">
       <header class="comp-head">
         <p class="kicker rv" style="--d:0"><span class="k-line"></span><svg class="ico" aria-hidden="true"><use href="#i-trend"></use></svg>Extra · Concorrência</p>
-        <h2 class="h2 rv" style="--d:1">Os concorrentes diretos <span class="grad-text">validam a demanda.</span></h2>
+        <h2 class="h2 rv" style="--d:1">A demanda <span class="grad-text">já existe.</span></h2>
         <p class="cmp-lead rv" style="--d:2">Já existe quem venda infraestrutura de automação por meio de parceiros.</p>
       </header>
 

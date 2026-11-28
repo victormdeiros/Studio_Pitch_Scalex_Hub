@@ -1,7 +1,7 @@
 // Slide 4 do pitch: o conceito central — uma tecnologia, duas frentes de mercado, um único propósito.
 export default {
   id:'resumo-frentes',
-  title:'Uma tecnologia. Duas frentes. Um único propósito.',
+  title:'Uma tecnologia, duas frentes.',
   theme:'dark',
   number:'04',
   notes:[
@@ -18,7 +18,7 @@ export default {
       <div class="btf-glow" aria-hidden="true"></div>
       <header class="bt-head">
         <p class="kicker rv" style="--d:0"><span class="k-line"></span><svg class="ico" aria-hidden="true"><use href="#i-route"></use></svg>Duas frentes de mercado</p>
-        <h2 class="bt-title rv" style="--d:1">Uma tecnologia. Duas frentes. <span class="grad-text">Um único propósito.</span></h2>
+        <h2 class="bt-title rv" style="--d:1">Uma tecnologia, <span class="grad-text">duas frentes.</span></h2>
       </header>
 
       <div class="btf-stage">

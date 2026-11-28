@@ -1,11 +1,11 @@
 // Slide 8 do pitch: diferenciais enterprise — segurança jurídica, infraestrutura corporativa e projetos sob medida.
 export default {
   id:'resumo-enterprise-confianca',
-  title:'Confiança para operar IA em escala corporativa.',
+  title:'Segurança de nível corporativo.',
   theme:'dark',
   number:'08',
   notes:[
-    'TEMPO ALVO: 25 segundos',
+    'TEMPO ALVO: 20 segundos',
     [
       'Segurança jurídica e governança',
       'Proteção de dados · IA responsável',
@@ -21,7 +21,7 @@ export default {
     <div class="btc">
       <header class="bt-head">
         <p class="kicker rv" style="--d:0"><span class="k-line"></span><svg class="ico" aria-hidden="true"><use href="#i-shield"></use></svg>Frente 2 · Enterprise · diferenciais</p>
-        <h2 class="bt-title rv" style="--d:1">Confiança para operar IA <span class="grad-text">em escala corporativa.</span></h2>
+        <h2 class="bt-title rv" style="--d:1">Segurança de <span class="grad-text">nível corporativo.</span></h2>
       </header>
 
       <div class="btc-grid">

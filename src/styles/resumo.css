@@ -225,3 +225,54 @@
 
 /* Capa · título longo de posicionamento, em corpo menor que o da completa. */
 .cover-title.btk-title{font-size:42px;line-height:1.08;letter-spacing:-.045em;max-width:700px}
+
+/* Problema · a dor que vivemos: ferramentas descentralizadas e automação convencional lado a lado. */
+.bt2-quote{position:absolute;left:70px;right:70px;top:136px;display:flex;align-items:baseline;gap:18px;margin:0;padding:6px 0 6px 18px;border-left:3px solid transparent;border-image:linear-gradient(180deg,#8ea2ff,#c084fc,#22d3ee) 1}
+.bt2-quote p{margin:0;font-size:19.5px;line-height:1.3;letter-spacing:-.025em;font-weight:600;font-style:italic;color:#e8eeff}
+.bt2-quote cite{flex:none;margin-left:auto;font-style:normal;font-size:9px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#c4b5fd}
+.bt2-board{position:absolute;top:196px;width:560px;height:380px;border:1px solid #ffffff16;border-radius:16px;background:linear-gradient(180deg,#0a1428f7,#070f1ef7);box-shadow:0 30px 80px #0007;overflow:hidden}
+.bt2-board.left{left:70px}
+.bt2-board.right{right:70px;border-color:#fb718533}
+.bt2-board .rpt-bar{height:40px}
+.bt2-canvas{position:absolute;left:0;right:0;top:40px;bottom:0}
+.bt2-canvas::before{content:'';position:absolute;inset:0;background-image:radial-gradient(#ffffff14 1px,transparent 1px);background-size:20px 20px;opacity:.5;pointer-events:none}
+.bt2-canvas .rpt-ten{font-size:150px;top:auto;bottom:-20px}
+.bt2-canvas .rpt-chip h3{font-size:11px}
+.bt2-canvas .rpt-chip p{font-size:8px}
+.bt2-edges{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.bt2-canvas .rpb-node b{font-size:10.5px}
+.bt2-canvas .rpb-node em{font-size:6.6px}
+.bt2-redo{position:absolute;left:14px;bottom:10px;z-index:3;display:flex;align-items:center;gap:7px;padding:6px 11px;border:1px solid #fb718566;border-radius:999px;background:#1d0d1aee;font-size:8px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#fecdd3}
+.bt2-redo .ico{width:12px;height:12px;color:#fb7185;animation:spin 6s linear infinite}
+.bt2-eq{position:absolute;left:70px;right:70px;top:598px;display:flex;align-items:center;gap:14px;padding:14px 22px;border:1px solid #e11d4833;border-radius:14px;background:linear-gradient(90deg,#e11d480d,#b06cff0a)}
+.bt2-eq span{padding:7px 14px;border:1px solid #ffffff1f;border-radius:999px;background:#ffffff08;font-size:15px;font-weight:700;letter-spacing:-.015em;color:#dbe5f7}
+.bt2-eq i{font-style:normal;font-size:24px;font-weight:700;color:#fb7185}
+.bt2-eq b{font-size:26px;letter-spacing:-.04em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* Solução · módulos ligados um a um e a facilidade de implantação, depois da convergência. */
+.rsp-grid .rsf-sw{width:22px;height:12px;margin-left:auto;padding:2px}
+.rsp-grid .rsf-sw span{width:8px;height:8px;transform:translateX(10px)}
+.slide.active .rsp-grid .rsf-sw span{animation:btSwitch .4s var(--ease) backwards;animation-delay:calc(4.3s + var(--i,0)*.14s)}
+@keyframes btSwitch{from{transform:translateX(0);opacity:.6}to{transform:translateX(10px);opacity:1}}
+.bt3-apply{display:flex;align-items:center;gap:5px;margin-left:auto;padding:4px 8px;border-radius:999px;background:#34d39914;border:1px solid #34d39940;font-style:normal;font-size:6.8px;letter-spacing:.06em;color:#6ee7b7}
+.bt3-apply .ico{width:9px;height:9px}
+.bt3-ease{position:absolute;left:70px;right:70px;top:572px;display:flex;justify-content:center;gap:14px}
+.bt3-ease span{display:flex;align-items:center;gap:9px;padding:9px 18px;border:1px solid #22d3ee40;border-radius:999px;background:#22d3ee10;font-size:14px;font-weight:700;letter-spacing:-.015em;color:#e0f2fe}
+.bt3-ease .ico{width:16px;height:16px;color:#67e8f9}
+.slide.active .bt3-ease span{animation:rsfRowIn .5s var(--ease) backwards;animation-delay:calc(5.1s + var(--i,0)*.18s)}
+
+/* Trajetória · só o "hoje": texto à esquerda e ganhos empilhados à direita. */
+.btt-path.solo{grid-template-columns:1fr;height:320px}
+.btt-step.solo{flex-direction:row;align-items:center;gap:40px;padding:28px 34px}
+.btt-step.solo .btt-main{flex:1;min-width:0}
+.btt-step.solo .btt-main .btt-when{display:inline-block}
+.btt-step.solo h3{font-size:36px}
+.btt-step.solo p{font-size:16px}
+.btt-step.solo .btt-gains{flex:1;grid-template-columns:1fr;margin-top:0}
+.btt-step.solo .btt-gains span{padding:16px 18px;font-size:18px;letter-spacing:-.02em}
+.btt-step.solo .btt-gains .ico{width:22px;height:22px}
+
+/* Fechamento · frase final mais longa, em corpo menor que o display padrão. */
+.s11-invite .display.btz-final{font-size:42px;line-height:1.1;max-width:760px}
+.rsp-grid .rsf-sw{display:block;border-radius:999px;background:linear-gradient(100deg,#6d7cff,#2dd4f5);box-shadow:0 0 10px #6d7cff55}
+.rsp-grid .rsf-sw span{display:block;padding:0;border:0;border-radius:50%;background:#fff;box-shadow:0 1px 3px #0005}

@@ -11,18 +11,18 @@ import fechamento from './slides-resumo/18-fechamento.mjs';
 import extraConcorrencia from './slides-resumo/19-extra-concorrencia.mjs';
 
 /* Pitch de 3 minutos para batalha de startups:
-   quem somos → problema → solução → duas frentes → revendedores → enterprise → trajetória → convite.
+   quem somos → a dor que vivemos → solução → duas frentes → revendedores → enterprise → hoje → convite.
    Uma tecnologia. Duas frentes de mercado. Um único propósito. */
 const sequencia=[
   capa,                     // 10s
-  problema,                 // 20s
-  solucao,                  // 20s
+  problema,                 // 30s
+  solucao,                  // 25s
   frentes,                  // 10s
   revendedores,             // 25s
   revendedoresDiferenciais, // 20s
   enterprise,               // 20s
-  enterpriseConfianca,      // 25s
-  trajetoria,               // 20s
+  enterpriseConfianca,      // 20s
+  trajetoria,               // 10s
   fechamento,               // 10s → 180s
   // Extra depois do fechamento, fora dos 3 minutos: só se sobrar tempo.
   extraConcorrencia

@@ -1,7 +1,7 @@
 // Slide 6 do pitch: diferenciais para revendedores, um cartão por diferencial e um mini-visual em cada.
 export default {
   id:'resumo-revendedores-diferenciais',
-  title:'Por que revendedores escolhem a ScaleX Hub.',
+  title:'Por que revender com a gente.',
   theme:'dark',
   number:'06',
   notes:[
@@ -19,7 +19,7 @@ export default {
     <div class="btd">
       <header class="bt-head">
         <p class="kicker rv" style="--d:0"><span class="k-line"></span><svg class="ico" aria-hidden="true"><use href="#i-spark"></use></svg>Frente 1 · Revendedores · diferenciais</p>
-        <h2 class="bt-title rv" style="--d:1">Por que revendedores escolhem <span class="grad-text">a ScaleX Hub.</span></h2>
+        <h2 class="bt-title rv" style="--d:1">Por que revender <span class="grad-text">com a gente.</span></h2>
       </header>
 
       <div class="btd-grid">

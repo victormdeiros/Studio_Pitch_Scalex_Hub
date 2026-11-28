@@ -1,24 +1,26 @@
-// Slide 3 do pitch: a solução e a proposta de valor — as ferramentas convergem para um único ecossistema.
+// Slide 3 do pitch: a solução — as ferramentas convergem para um único ecossistema, que se implanta ativando módulos.
 export default {
   id:'resumo-solucao-ferramentas',
-  title:'Um único ecossistema de IA para operar e escalar.',
+  title:'Tudo num só lugar. Pronto para ativar.',
   theme:'dark',
   number:'03',
   notes:[
-    'TEMPO ALVO: 20 segundos',
+    'TEMPO ALVO: 25 segundos',
     [
-      '10 ferramentas → 1 ecossistema',
-      'Comercial + atendimento + automação + IA',
-      'Fácil de implantar e de usar → adesão real',
-      'Centralize. Execute. Scale.'
-    ]
+      'Criamos o que faltava pra gente',
+      '10 ferramentas → 1 plataforma',
+      'Comercial, atendimento, automação e IA juntos',
+      'Sem montar fluxo: configura e ativa',
+      'Replica para cada cliente em 1 clique'
+    ],
+    'Implantação: em vez de construir e conectar fluxos, o cliente configura e ativa módulos prontos. Menor tempo de implantação, menor curva de aprendizado e mais facilidade para replicar.'
   ],
   html:`
     <div class="rsp">
       <header class="rsp-head">
-        <p class="kicker rv" style="--d:0"><span class="k-line"></span><svg class="ico" aria-hidden="true"><use href="#i-layers"></use></svg>Solução · proposta de valor</p>
-        <h2 class="rsp-title rv" style="--d:1">Um único ecossistema. <span class="grad-text">Centralize. Execute. Scale.</span></h2>
-        <p class="rsp-sub rv" style="--d:2">Comercial, atendimento, automações e inteligência artificial em uma só tecnologia.</p>
+        <p class="kicker rv" style="--d:0"><span class="k-line"></span><svg class="ico" aria-hidden="true"><use href="#i-layers"></use></svg>A solução</p>
+        <h2 class="rsp-title rv" style="--d:1">Tudo num só lugar. <span class="grad-text">Pronto para ativar.</span></h2>
+        <p class="rsp-sub rv" style="--d:2">Comercial, atendimento, automação e IA numa plataforma só. Sem montar fluxo: configura, ativa e replica.</p>
       </header>
 
       <div class="rsp-stage">
@@ -72,21 +74,27 @@ export default {
               <i><b>C</b>Cliente C<em>ativo</em></i>
             </aside>
             <div class="rsp-grid">
-              <span><svg class="ico"><use href="#i-message"></use></svg>Atendimento<i></i></span>
-              <span><svg class="ico"><use href="#i-users"></use></svg>CRM<i></i></span>
-              <span><svg class="ico"><use href="#i-workflow"></use></svg>Automação<i></i></span>
-              <span><svg class="ico"><use href="#i-bot"></use></svg>Agentes de IA<i></i></span>
-              <span><svg class="ico"><use href="#i-chart"></use></svg>Dados<i></i></span>
-              <span><svg class="ico"><use href="#i-target"></use></svg>Tracking<i></i></span>
+              <span><svg class="ico"><use href="#i-message"></use></svg>Atendimento<i class="rsf-sw" style="--i:0"><span></span></i></span>
+              <span><svg class="ico"><use href="#i-users"></use></svg>CRM<i class="rsf-sw" style="--i:1"><span></span></i></span>
+              <span><svg class="ico"><use href="#i-workflow"></use></svg>Automação<i class="rsf-sw" style="--i:2"><span></span></i></span>
+              <span><svg class="ico"><use href="#i-bot"></use></svg>Agentes de IA<i class="rsf-sw" style="--i:3"><span></span></i></span>
+              <span><svg class="ico"><use href="#i-chart"></use></svg>Dados<i class="rsf-sw" style="--i:4"><span></span></i></span>
+              <span><svg class="ico"><use href="#i-target"></use></svg>Tracking<i class="rsf-sw" style="--i:5"><span></span></i></span>
             </div>
           </div>
-          <div class="rsp-ui-foot"><span>10 ferramentas</span><i>→</i><b>1 ecossistema centralizado</b></div>
+          <div class="rsp-ui-foot"><span>10 ferramentas</span><i>→</i><b>1 plataforma</b><em class="bt3-apply"><svg class="ico"><use href="#i-check"></use></svg>Aplicar a todos os clientes · 1 clique</em></div>
         </div>
 
         <span class="rsp-ghost left rv" style="--d:5" aria-hidden="true">10 logins</span>
         <span class="rsp-ghost right rv" style="--d:8" aria-hidden="true">1 plataforma</span>
       </div>
 
-      <p class="rsp-takeaway rv" style="--d:8">Não entregamos ferramentas soltas. <span>Entregamos tecnologia integrada para operar com IA.</span></p>
+      <div class="bt3-ease" aria-label="Implantação fácil">
+        <span style="--i:0"><svg class="ico" aria-hidden="true"><use href="#i-code"></use></svg>Sem programar</span>
+        <span style="--i:1"><svg class="ico" aria-hidden="true"><use href="#i-check"></use></svg>Configura e ativa</span>
+        <span style="--i:2"><svg class="ico" aria-hidden="true"><use href="#i-repeat"></use></svg>Replica para cada cliente</span>
+      </div>
+
+      <p class="rsp-takeaway rv" style="--d:8">Menos tempo montando automação. <span>Mais tempo atendendo e vendendo.</span></p>
     </div>`
 };

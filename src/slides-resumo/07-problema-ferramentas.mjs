@@ -1,103 +1,129 @@
-// Slide 2 do pitch: o problema de mercado — operações fragmentadas em ferramentas isoladas.
+// Slide 2 do pitch: a dor que vivemos — ferramentas descentralizadas e automação convencional, lado a lado.
+// Ferramentas soltas: [ícone, nome, exemplos, x, y, largura, rotação, selo, selo embaixo]
+const tools=[
+  ['i-database','CRM','Pipedrive · HubSpot',14,16,150,-2.4,'dado duplicado'],
+  ['i-workflow','Automação','Make · Zapier',198,8,150,2.1,'integração manual'],
+  ['i-chart','Dashboards','Power BI · Databox',384,22,150,-1.6,'planilha no meio',true],
+  ['i-message','Omnichannel','Zenvia · Kommo',22,128,150,2.4,'login separado'],
+  ['i-bot','Agentes de IA','Chatbase · Blip',392,132,150,1.9],
+  ['i-search','Prospecção','Apollo · Lusha',12,240,150,-2.2],
+  ['i-layout','Páginas','Wix · WordPress',200,252,150,2.6],
+  ['i-target','Tracking','timtim.app',388,236,150,-2.8]
+];
+// Automação convencional: [classe, ícone, nome, legenda, x, y]
+const nodes=[
+  ['trigger','i-arrow','Entrada','trigger',14,30],
+  ['','i-users','Lead','origem',14,120],
+  ['bad','i-code','API','dependência',14,210],
+  ['data','i-database','CRM','dados',206,10],
+  ['logic','i-route','Roteador','condição',206,90],
+  ['','i-cloud','Webhook','integração',206,170],
+  ['ai','i-bot','IA','prompt',206,250],
+  ['channel','i-message','WhatsApp','canal',400,40],
+  ['','i-repeat','Follow-up','agenda',400,130],
+  ['','i-file','Planilha','relatório',400,220]
+];
+const wires=[
+  'M154 54C180 54 180 34 206 34','M154 54C180 54 180 114 206 114',
+  'M154 144C180 144 180 114 206 114','M154 144C180 144 180 194 206 194',
+  'M154 234C180 234 180 194 206 194','M154 234C180 234 180 274 206 274',
+  'M346 34C373 34 373 64 400 64','M346 114C373 114 373 64 400 64',
+  'M346 114C373 114 373 154 400 154','M346 274C373 274 373 244 400 244'
+];
+
 export default {
   id:'resumo-problema-ferramentas',
-  title:'Descentralização das ferramentas = perda de tempo e dinheiro.',
+  title:'Sentimos essa dor na pele.',
   theme:'dark',
   number:'02',
   notes:[
-    'TEMPO ALVO: 20 segundos',
+    'TEMPO ALVO: 30 segundos',
     [
-      'Uma jornada = até 10 ferramentas',
-      'Cada uma: login, assinatura, dados próprios',
-      'Resultado: custo alto e baixa adesão',
-      'Agências: implantar é lento e caro',
-      'Empresas: sem visão única da operação'
+      'Nascemos implantando IA nos clientes',
+      'Sentimos a dor na pele',
+      'Dez ferramentas soltas: login, assinatura e dado em cada uma',
+      'Automação convencional: montar, integrar e manter fluxo a fluxo',
+      'Um fluxo quebra a cada mudança · tudo de novo a cada cliente',
+      'Resultado: perda de tempo e dinheiro'
     ],
+    'Origem: a ScaleX nasceu como operação de serviço, implantando IA nos clientes (agência Hub ConverseIA, 2024–2025). A plataforma nasceu dessa dor.',
     'As ferramentas citadas são exemplos de categorias usadas no mercado; não são concorrentes diretos nem indicam avaliação de qualidade.'
   ],
   html:`
-    <div class="rpt">
+    <div class="rpt bt2">
       <header class="rpt-head">
-        <p class="kicker rv" style="--d:0"><span class="k-line"></span><svg class="ico" aria-hidden="true"><use href="#i-grid"></use></svg>Problema de mercado</p>
-        <h2 class="rpt-title rv" style="--d:1">Descentralização das ferramentas =<br><span class="grad-text">perda de tempo e dinheiro.</span></h2>
+        <p class="kicker rv" style="--d:0"><span class="k-line"></span><svg class="ico" aria-hidden="true"><use href="#i-target"></use></svg>Onde tudo começou · o problema</p>
+        <h2 class="rpt-title rv" style="--d:1">Sentimos essa dor <span class="grad-text">na pele.</span></h2>
       </header>
 
-      <div class="rpt-board rv" style="--d:2">
+      <blockquote class="bt2-quote rv" style="--d:2">
+        <p>“Implantávamos IA para clientes costurando dez ferramentas e fluxos que quebravam a cada mudança.”</p>
+        <cite>Victor Medeiros · fundador</cite>
+      </blockquote>
+
+      <section class="bt2-board left rv" style="--d:3">
         <div class="rpt-bar">
           <span class="rpt-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-          <span class="rpt-btitle">Uma jornada de atendimento · dez ferramentas</span>
-          <span class="rpt-stats"><b>10</b> assinaturas <span>·</span> <b>10</b> logins <span>·</span> <b class="bad">baixa</b> adesão</span>
+          <span class="rpt-btitle">Ferramentas descentralizadas</span>
+          <span class="rpt-stats"><b>10</b> logins <span>·</span> <b>10</b> assinaturas</span>
         </div>
-
-        <div class="rpt-canvas">
+        <div class="bt2-canvas">
           <span class="rpt-ten" aria-hidden="true">10</span>
-          <svg class="rpt-tangle" viewBox="0 0 1140 360" aria-hidden="true">
+          <svg class="rpt-tangle" viewBox="0 0 560 322" aria-hidden="true">
             <g class="rpt-wires">
-              <path style="--i:0" d="M196 36C262 78 302 62 406 82"/>
-              <path style="--i:1" d="M408 32C502 48 566 28 654 70"/>
-              <path style="--i:2" d="M652 34C752 76 820 46 936 74"/>
-              <path style="--i:3" d="M196 236C296 196 362 246 476 228"/>
-              <path style="--i:4" d="M478 240C584 210 642 258 766 248"/>
-              <path style="--i:5" d="M766 256C860 230 924 254 1012 236"/>
-              <path style="--i:6" d="M256 104C322 142 366 120 438 160"/>
-              <path style="--i:7" d="M524 110C566 158 628 178 706 170"/>
-              <path style="--i:8" d="M792 102C838 142 880 166 930 190"/>
-              <path style="--i:9" d="M170 174C260 216 340 226 428 244"/>
-              <path style="--i:10" d="M300 96C360 120 404 138 452 152"/>
-              <path style="--i:11" d="M612 92C592 116 578 132 562 150"/>
-              <path style="--i:12" d="M780 100C760 120 742 140 726 158"/>
-              <path style="--i:13" d="M330 20C386 8 432 22 488 48"/>
-              <path style="--i:14" d="M700 22C760 6 818 14 872 36"/>
-              <path style="--i:15" d="M118 254C180 280 224 286 292 276"/>
-              <path style="--i:16" d="M820 278C878 290 924 286 990 268"/>
-              <path style="--i:17" d="M382 254C420 230 446 212 470 196"/>
+              <path style="--i:0" d="M164 40C190 58 206 52 234 46"/>
+              <path style="--i:1" d="M348 36C372 52 388 50 404 56"/>
+              <path style="--i:2" d="M90 64C110 96 120 112 120 128"/>
+              <path style="--i:3" d="M300 60C296 100 286 128 280 150"/>
+              <path style="--i:4" d="M172 156C210 150 236 152 250 152"/>
+              <path style="--i:5" d="M466 76C470 100 468 116 466 132"/>
+              <path style="--i:6" d="M100 178C96 206 92 222 88 240"/>
+              <path style="--i:7" d="M162 268C180 272 192 274 200 274"/>
+              <path style="--i:8" d="M350 274C366 268 378 262 388 258"/>
+              <path style="--i:9" d="M460 180C462 204 462 220 462 236"/>
             </g>
             <g class="rpt-broken">
-              <path d="M452 158L504 170"/>
-              <path d="M556 150L610 160"/>
-              <path d="M720 160L768 150"/>
-              <path d="M330 120L374 134"/>
+              <path d="M310 152L392 150"/>
+              <path d="M276 172L272 248"/>
             </g>
             <g class="rpt-cross">
-              <path d="m504 166 9 9m0-9-9 9"/>
-              <path d="m610 156 9 9m0-9-9 9"/>
-              <path d="m768 146 9 9m0-9-9 9"/>
-              <path d="m374 130 9 9m0-9-9 9"/>
-            </g>
-            <g class="rpt-ports">
-              <circle cx="196" cy="36" r="2.4"/><circle cx="654" cy="70" r="2.4"/><circle cx="936" cy="74" r="2.4"/>
-              <circle cx="476" cy="228" r="2.4"/><circle cx="766" cy="248" r="2.4"/><circle cx="1012" cy="236" r="2.4"/>
+              <path d="m346 146 9 9m0-9-9 9"/>
+              <path d="m270 206 9 9m0-9-9 9"/>
             </g>
           </svg>
-
-          <span class="rpt-dot" style="offset-path:path('M196 36C262 78 302 62 406 82');animation-duration:7s"></span>
-          <span class="rpt-dot alt" style="offset-path:path('M408 32C502 48 566 28 654 70');animation-duration:8.5s;animation-delay:2.2s"></span>
-          <span class="rpt-dot" style="offset-path:path('M524 110C566 158 628 178 706 170');animation-duration:6.5s;animation-delay:1.1s"></span>
-          <span class="rpt-dot alt" style="offset-path:path('M300 96C360 120 404 138 452 152');animation-duration:7.5s;animation-delay:3.6s"></span>
-
-          <div class="rpt-chip rv" style="--d:3;left:0;top:8px;width:190px"><div class="rpt-chip-in" style="--rot:-2.4deg"><span class="rpt-flag">dado duplicado</span><h3><svg class="ico" aria-hidden="true"><use href="#i-database"></use></svg>CRM</h3><p>Pipedrive · HubSpot · RD CRM</p></div></div>
-          <div class="rpt-chip rv" style="--d:4;left:210px;top:-2px;width:198px"><div class="rpt-chip-in" style="--rot:2.1deg"><span class="rpt-flag">integração manual</span><h3><svg class="ico" aria-hidden="true"><use href="#i-workflow"></use></svg>Automação</h3><p>Make · Zapier · Pluga</p></div></div>
-          <div class="rpt-chip rv" style="--d:5;left:432px;top:16px;width:190px"><div class="rpt-chip-in" style="--rot:-1.6deg"><span class="rpt-flag low">planilha no meio</span><h3><svg class="ico" aria-hidden="true"><use href="#i-chart"></use></svg>Dashboards</h3><p>Power BI · Databox</p></div></div>
-          <div class="rpt-chip rv" style="--d:6;left:648px;top:0;width:198px"><div class="rpt-chip-in" style="--rot:2.6deg"><h3><svg class="ico" aria-hidden="true"><use href="#i-search"></use></svg>Prospecção</h3><p>Apollo · Lusha · Hunter</p></div></div>
-          <div class="rpt-chip rv" style="--d:7;left:868px;top:12px;width:190px"><div class="rpt-chip-in" style="--rot:-2.1deg"><h3><svg class="ico" aria-hidden="true"><use href="#i-layout"></use></svg>Páginas</h3><p>Wix · WordPress · Webflow</p></div></div>
-
-          <div class="rpt-chip rv" style="--d:4;left:44px;top:210px;width:192px"><div class="rpt-chip-in" style="--rot:2.4deg"><span class="rpt-flag">login separado</span><h3><svg class="ico" aria-hidden="true"><use href="#i-message"></use></svg>Omnichannel</h3><p>Zenvia · Kommo · ChatGuru</p></div></div>
-          <div class="rpt-chip rv" style="--d:5;left:278px;top:228px;width:190px"><div class="rpt-chip-in" style="--rot:-2.6deg"><h3><svg class="ico" aria-hidden="true"><use href="#i-users"></use></svg>Gestão de grupos</h3><p>Periskope · TimelinesAI</p></div></div>
-          <div class="rpt-chip rv" style="--d:6;left:508px;top:198px;width:198px"><div class="rpt-chip-in" style="--rot:1.9deg"><h3><svg class="ico" aria-hidden="true"><use href="#i-bot"></use></svg>Agentes de IA</h3><p>Chatbase · Blip</p></div></div>
-          <div class="rpt-chip rv" style="--d:7;left:740px;top:236px;width:194px"><div class="rpt-chip-in" style="--rot:-2.8deg"><h3><svg class="ico" aria-hidden="true"><use href="#i-spark"></use></svg>Assistentes de IA</h3><p>Adapta.org · Abacus</p></div></div>
-          <div class="rpt-chip rv" style="--d:8;left:946px;top:202px;width:188px"><div class="rpt-chip-in" style="--rot:1.5deg"><h3><svg class="ico" aria-hidden="true"><use href="#i-target"></use></svg>Tracking</h3><p>timtim.app</p></div></div>
-
-          <div class="rpt-knot rv" style="--d:7" aria-hidden="true"><i></i>operação fragmentada</div>
+          <span class="rpt-dot" style="offset-path:path('M164 40C190 58 206 52 234 46');animation-duration:5s"></span>
+          <span class="rpt-dot alt" style="offset-path:path('M172 156C210 150 236 152 250 152');animation-duration:6s;animation-delay:1.6s"></span>
+          ${tools.map(([ico,name,ex,x,y,w,rot,flag,low],i)=>`<div class="rpt-chip rv" style="--d:${3+(i%5)};left:${x}px;top:${y}px;width:${w}px"><div class="rpt-chip-in" style="--rot:${rot}deg">${flag?`<span class="rpt-flag${low?' low':''}">${flag}</span>`:''}<h3><svg class="ico" aria-hidden="true"><use href="#${ico}"></use></svg>${name}</h3><p>${ex}</p></div></div>`).join('\n          ')}
+          <div class="rpt-knot rv" style="--d:7;left:282px;top:160px" aria-hidden="true"><i></i>dados espalhados</div>
         </div>
-      </div>
+      </section>
 
-      <div class="rpt-cost rv" style="--d:8">
-        <span><svg class="ico" aria-hidden="true"><use href="#i-banknote"></use></svg>Múltiplas assinaturas</span>
-        <span><svg class="ico" aria-hidden="true"><use href="#i-grid"></use></svg>Dados descentralizados</span>
-        <span><svg class="ico" aria-hidden="true"><use href="#i-users"></use></svg>Baixa adesão</span>
-        <span><svg class="ico" aria-hidden="true"><use href="#i-trend-down"></use></svg>Ferramentas subutilizadas</span>
-      </div>
+      <section class="bt2-board right rv" style="--d:4">
+        <div class="rpt-bar">
+          <span class="rpt-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="rpt-btitle">Automação convencional</span>
+          <span class="rpt-stats"><b>montar</b> <span>·</span> <b>integrar</b> <span>·</span> <b class="bad">manter</b></span>
+        </div>
+        <div class="bt2-canvas">
+          <svg class="bt2-edges" viewBox="0 0 560 322" aria-hidden="true">
+            <g class="rpb-wires">
+              ${wires.map((d,i)=>`<path style="--i:${i}" d="${d}"/>`).join('')}
+              <path class="cross" style="--i:10" d="M346 34C373 34 373 154 400 154"/>
+            </g>
+            <path class="rpb-broken" d="M346 194C373 194 373 244 400 244"/>
+            <g class="rpb-cut"><path d="M366 212l14 14m0-14-14 14"/><circle cx="373" cy="219" r="10"/></g>
+            <text class="rpb-cutlabel" x="296" y="238">API mudou</text>
+          </svg>
+          <span class="rpb-dot" style="offset-path:path('M154 54C180 54 180 34 206 34');animation-duration:2.8s"></span>
+          <span class="rpb-dot alt" style="offset-path:path('M346 114C373 114 373 154 400 154');animation-duration:3.2s;animation-delay:.8s"></span>
+          <span class="rpb-dot" style="offset-path:path('M154 144C180 144 180 194 206 194');animation-duration:3s;animation-delay:1.5s"></span>
+          ${nodes.map(([cls,ico,name,cap,x,y],i)=>`<div class="rpb-node ${cls} rv" style="--d:${4+(i%4)};left:${x}px;top:${y}px"><span class="rpb-ico"><svg class="ico" aria-hidden="true"><use href="#${ico}"></use></svg></span><div><b>${name}</b><em>${cap}</em></div></div>`).join('\n          ')}
+          <span class="bt2-redo rv" style="--d:8"><svg class="ico" aria-hidden="true"><use href="#i-repeat"></use></svg>Refazer tudo a cada cliente</span>
+        </div>
+      </section>
 
-      <p class="rpt-takeaway rv" style="--d:9">Muita ferramenta, pouca adesão. <span>E nenhuma visão única da operação.</span></p>
+      <div class="bt2-eq rv" style="--d:8">
+        <span>Ferramentas soltas</span><i>+</i><span>Automação frágil</span><i>=</i><b>perda de tempo e dinheiro.</b>
+      </div>
     </div>`
 };

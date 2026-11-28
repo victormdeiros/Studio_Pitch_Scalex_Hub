@@ -17,7 +17,7 @@ const ys=[48,128,208,288];
 
 export default {
   id:'resumo-revendedores',
-  title:'Revendedores: a tecnologia por trás de quem vende tecnologia.',
+  title:'Revendedores: sua marca, nossa tecnologia.',
   theme:'dark',
   number:'05',
   notes:[
@@ -35,7 +35,7 @@ export default {
     <div class="btr">
       <header class="bt-head">
         <p class="kicker rv" style="--d:0"><span class="k-line"></span><svg class="ico" aria-hidden="true"><use href="#i-users"></use></svg>Frente 1 · Revendedores · nossa frente principal</p>
-        <h2 class="bt-title rv" style="--d:1">A tecnologia por trás de <span class="grad-text">quem vende tecnologia.</span></h2>
+        <h2 class="bt-title rv" style="--d:1">Sua marca, <span class="grad-text">nossa tecnologia.</span></h2>
       </header>
 
       <div class="btr-labels rv" style="--d:2">
