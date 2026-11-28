@@ -1,12 +1,12 @@
 // Slide 10 do pitch: TAM, SAM e SOM, com o recorte inicial do Nordeste em destaque.
 export default {
   id:'resumo-mercado',
-  title:'O mercado está mapeado. Sabemos onde começar.',
+  title:'Dois mercados. Uma infraestrutura para escalar.',
   theme:'light',
   number:'10',
   notes:[
     'TEMPO ALVO: 20 segundos',
-    'O mercado está mapeado e sabemos onde começar. O dimensionamento foi desenvolvido com apoio de mentorias recebidas durante nosso processo de pré-aceleração, o que permitiu uma análise mais direcionada do mercado e das oportunidades. A ScaleX Hub é uma empresa incubada no Porto Digital, em Recife, e usa essa inserção no ecossistema de inovação como ponto estratégico para iniciar a expansão. Nosso recorte inicial é o Nordeste: um cenário de 6,4 mil parceiros até 2029, antes da expansão para outros mercados.',
+    'Atuamos em duas frentes: agências e consultorias que implementam soluções para seus clientes, e empresas enterprise com mais de 300 usuários que precisam centralizar operações e agentes de IA. O dimensionamento foi desenvolvido com apoio de mentorias recebidas durante nosso processo de pré-aceleração, o que permitiu uma análise mais direcionada do mercado e das oportunidades. A ScaleX Hub é uma empresa embarcada no Porto Digital, em Recife, e usa essa inserção no ecossistema de inovação como ponto estratégico para iniciar a expansão. Nosso recorte inicial é o Nordeste: um cenário de 6,4 mil parceiros até 2029, antes da expansão para outros mercados.',
     'TAM: 422,3 mil estabelecimentos de TI, agências e marketing direto no Brasil. SAM: 259,1 mil, nos cinco CNAEs prioritários. Base do Nordeste: 26,8 mil estabelecimentos nos nove estados. SOM 2029: 6,4 mil parceiros (base +20% × captura de 20%).',
     'TAM e SAM são fornecedores potenciais por atividade (CNAE), não vendedores comprovados de IA. SOM é cenário estratégico, não resultado observado nem carteira contratada. Fontes: Receita Federal/CNPJ, API PJ e Radar da Telecom (set/2026).',
     'Só 17% das empresas pesquisadas no Brasil usam IA (Cetic.br 2025): a maior parte do mercado que precisa de automação de atendimento ainda não adotou a tecnologia.',
@@ -15,8 +15,8 @@ export default {
   html:`
     <div class="rm rmk">
       <header class="rm-head">
-        <p class="kicker rv" style="--d:0"><span class="k-line"></span><svg class="ico" aria-hidden="true"><use href="#i-target"></use></svg>Mercado · TAM, SAM e SOM</p>
-        <h2 class="rm-title rv" style="--d:1">O mercado está mapeado. <span class="grad-text">Sabemos onde começar.</span></h2>
+        <p class="kicker rv" style="--d:0"><span class="k-line"></span><svg class="ico" aria-hidden="true"><use href="#i-target"></use></svg>Mercado · duas frentes de atuação</p>
+        <h2 class="rm-title rv" style="--d:1">Agências e enterprise. <span class="grad-text">Uma infraestrutura para escalar.</span></h2>
       </header>
 
       <div class="rmk-funnel">
@@ -30,7 +30,7 @@ export default {
         <span class="rmk-som-k">SOM · Nordeste · até 2029</span>
         <p class="rmk-som-n"><b>6,4 mil</b><span>parceiros</span></p>
         <div class="rmk-proof">
-          <span><svg class="ico" aria-hidden="true"><use href="#i-building"></use></svg><b>Porto Digital · Recife</b>Empresa incubada</span>
+          <span><svg class="ico" aria-hidden="true"><use href="#i-building"></use></svg><b>Porto Digital · Recife</b>Empresa embarcada</span>
           <span><svg class="ico" aria-hidden="true"><use href="#i-check"></use></svg><b>Pré-aceleração</b>Dimensionado com mentorias</span>
         </div>
       </article>
