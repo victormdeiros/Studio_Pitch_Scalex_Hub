@@ -2,22 +2,26 @@
 import base from '../slides/01-capa.mjs';
 
 const html=base.html
-  .replace('A tecnologia por trás de <span class="grad-text">quem vende tecnologia.</span>','Tecnologia de IA para <span class="grad-text">atendimento e operações.</span>')
-  .replace('Apresentação para investidores','Uma tecnologia · Duas frentes de mercado · Um único propósito')
+  .replace('A tecnologia por trás de <span class="grad-text">quem vende tecnologia.</span>','Plataforma SaaS própria <span class="grad-text">e white-label.</span>')
+  .replace('<p class="cover-sub rv" style="--d:2">Apresentação para investidores</p>',`<div class="btk-fronts rv" style="--d:2">
+          <p><b>Para quem precisa escalar</b> automação de atendimento: tecnologia com um ecossistema comercial integrado.</p>
+          <p><b>Para grandes empresas:</b> um sistema comercial integrado, com IA.</p>
+        </div>`)
   .replace('Scale • Execute • Centralize','Centralize • Execute • Scale')
-  .replace('</p>\n      </div>\n      <div class="cover-mark','</p>\n        <div class="cover-badge rv" style="--d:3"><i></i>Victor Medeiros · Fundador</div>\n      </div>\n      <div class="cover-mark');
+  .replace('</div>\n      </div>\n      <div class="cover-mark','</div>\n        <div class="cover-badge rv" style="--d:3"><i></i>Victor Medeiros · Fundador</div>\n      </div>\n      <div class="cover-mark');
 
 export default {
   ...base,
   id:'resumo-capa',
-  title:'Tecnologia de IA para atendimento e operações.',
+  title:'Plataforma SaaS própria e white-label.',
   notes:[
     'TEMPO ALVO: 10 segundos',
     'ABERTURA',
     [
       'Victor · fundador da ScaleX Hub',
-      'IA para atendimento e operações',
-      'Uma tecnologia · duas frentes · um propósito'
+      'Plataforma SaaS própria e white-label',
+      'Para quem escala automação de atendimento',
+      'Para grandes empresas: sistema comercial integrado'
     ]
   ],
   html

@@ -9,11 +9,11 @@ export default {
     [
       'Segurança jurídica e governança',
       'Proteção de dados · IA responsável',
-      'Só grandes nuvens: AWS, Oracle, Azure',
+      'Parceiro AWS e Oracle · também Azure',
       'Projetos sob medida',
       'Centralizar, organizar, automatizar com segurança'
     ],
-    'Trabalhamos exclusivamente com grandes provedores de nuvem (AWS, OCI e Azure). Não apresentamos certificações nem parcerias oficiais com esses provedores: a menção indica onde operamos as soluções.'
+    'Trabalhamos exclusivamente com grandes provedores de nuvem: somos parceiros AWS e Oracle (OCI) e também operamos em Microsoft Azure.'
   ],
   html:`
     <div class="btc">

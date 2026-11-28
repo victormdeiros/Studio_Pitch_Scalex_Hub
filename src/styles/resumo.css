@@ -165,15 +165,38 @@
 .btc-qual{display:flex;justify-content:space-between;gap:6px;margin-top:12px}
 .btc-qual i{flex:1;padding:7px 0;border-radius:999px;background:#22d3ee14;text-align:center;font-style:normal;font-size:10px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:#a5f3fc}
 
-/* Trajetória: prova de credibilidade */
-.btt .rtr-years{top:186px;height:292px}
-.btt .rtr-n b{font-size:72px}
-.btt .rtr-year.build .rtr-n b{font-size:72px}
-.btt-proof{position:absolute;left:70px;right:70px;top:502px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.btt-proof span{display:flex;flex-direction:column;justify-content:center;gap:3px;min-height:104px;padding:16px 20px 16px 84px;position:relative;border:1px solid #0a193614;border-radius:16px;background:#fff;box-shadow:0 16px 40px #4f46e50d;font-size:13px;color:#56688b}
-.btt-proof b{font-size:20px;letter-spacing:-.03em;color:#0a1936}
-.btt-proof i{position:absolute;left:20px;top:50%;display:grid;place-items:center;width:46px;height:46px;margin-top:-23px;border-radius:13px;background:linear-gradient(135deg,#3b5bff1f,#7c3aed1f)}
-.btt-proof .ico{width:22px;height:22px;color:#4f46e5}
+/* Trajetória: de quem implantava IA a quem fornece a tecnologia */
+.btt{position:absolute;inset:0;overflow:hidden}
+.btt-path{position:absolute;left:70px;right:70px;top:190px;height:320px;display:grid;grid-template-columns:1fr 70px 1.55fr;align-items:stretch}
+.btt-step{position:relative;display:flex;flex-direction:column;padding:24px 28px;border:1px solid #0a193614;border-radius:20px;background:#fff;box-shadow:0 20px 50px #4f46e510}
+.btt-when{align-self:flex-start;padding:5px 11px;border-radius:999px;background:#eef2ff;font-size:9px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#4f46e5}
+.btt-ico{display:grid;place-items:center;width:50px;height:50px;margin-top:18px;border-radius:14px;background:linear-gradient(135deg,#3b5bff1f,#7c3aed1f)}
+.btt-ico .ico{width:24px;height:24px;color:#4f46e5}
+.btt-ico img{width:34px}
+.btt-step h3{margin:16px 0 0;font-size:26px;line-height:1.08;letter-spacing:-.04em;color:#0a1936}
+.btt-step p{margin:8px 0 0;font-size:14px;line-height:1.45;color:#56688b}
+.btt-step.now{border-color:#41318a;background:linear-gradient(125deg,#0c1734,#221145 60%,#0e1b3d);box-shadow:0 24px 60px #4f46e52e}
+.btt-step.now .btt-when{background:#ffffff1f;color:#e9d5ff}
+.btt-step.now .btt-ico{background:#ffffff14}
+.btt-step.now h3{color:#fff;font-size:30px}
+.btt-step.now p{color:#c4cdfa}
+.btt-gains{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:auto}
+.btt-gains span{display:flex;align-items:center;gap:9px;padding:12px;border:1px solid #ffffff1f;border-radius:12px;background:#ffffff0d;font-size:13.5px;line-height:1.2;font-weight:700;color:#fff}
+.btt-gains .ico{width:18px;height:18px;flex:none;color:#67e8f9}
+.btt-arrow{display:grid;place-items:center}
+.btt-arrow i{position:relative;width:40px;height:2px;background:linear-gradient(90deg,#7c3aed,#0891b2)}
+.btt-arrow i::after{content:'';position:absolute;right:-1px;top:-5px;width:10px;height:10px;border-top:2px solid #0891b2;border-right:2px solid #0891b2;transform:rotate(45deg)}
+.btt-proof{position:absolute;left:70px;right:70px;top:540px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.btt-proof span{position:relative;display:flex;flex-direction:column;justify-content:center;gap:3px;min-height:92px;padding:14px 16px 14px 76px;border:1px solid #0a193614;border-radius:16px;background:#fff;box-shadow:0 16px 40px #4f46e50d;font-size:12.5px;color:#56688b}
+.btt-proof b{font-size:18px;line-height:1.15;letter-spacing:-.03em;color:#0a1936}
+.btt-proof i{position:absolute;left:16px;top:50%;display:grid;place-items:center;width:44px;height:44px;margin-top:-22px;border-radius:13px;background:linear-gradient(135deg,#3b5bff1f,#7c3aed1f)}
+.btt-proof .ico{width:21px;height:21px;color:#4f46e5}
+
+/* Capa: as duas propostas logo abaixo do título */
+.btk-fronts{display:flex;flex-direction:column;gap:10px;margin-top:26px;max-width:620px}
+.btk-fronts p{margin:0;padding:12px 16px;border-left:2px solid #8b5cf6;border-radius:0 12px 12px 0;background:#ffffff07;font-size:16px;line-height:1.4;color:#b9c7de}
+.btk-fronts p+p{border-left-color:#22d3ee}
+.btk-fronts b{color:#fff}
 
 /* Encerramento: as duas frentes ligadas à marca */
 .btz-fronts{display:flex;gap:12px;margin-top:24px}
