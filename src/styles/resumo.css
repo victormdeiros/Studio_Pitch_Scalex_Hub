@@ -224,7 +224,7 @@
 .btc-ready b{font-size:15px;letter-spacing:-.02em;color:#fff}
 
 /* Capa · título longo de posicionamento, em corpo menor que o da completa. */
-.cover-title.btk-title{font-size:42px;line-height:1.08;letter-spacing:-.045em;max-width:700px}
+.cover-title.btk-title{font-size:48px;line-height:1.06;letter-spacing:-.05em;max-width:700px}
 
 /* Problema · a dor que vivemos: ferramentas descentralizadas e automação convencional lado a lado. */
 .bt2-quote{position:absolute;left:70px;right:70px;top:136px;display:flex;align-items:baseline;gap:18px;margin:0;padding:6px 0 6px 18px;border-left:3px solid transparent;border-image:linear-gradient(180deg,#8ea2ff,#c084fc,#22d3ee) 1}
