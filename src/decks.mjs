@@ -23,7 +23,7 @@ export const decks=[
     switchLabel:'Completa',
     switchHref:'../index.html',
     title:'ScaleX Hub — Pitch resumido',
-    description:'Pitch resumido para investidores da ScaleX Hub, 2026, na direção de arte da apresentação completa.',
+    description:'Pitch comercial resumido da ScaleX Hub para agências e empresas enterprise.',
     slides:resumo,
     editable:true,
     contentPath:'content.json',
