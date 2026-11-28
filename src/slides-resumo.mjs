@@ -8,6 +8,8 @@ import enterprise from './slides-resumo/13-enterprise.mjs';
 import enterpriseConfianca from './slides-resumo/14-enterprise-confianca.mjs';
 import trajetoria from './slides-resumo/15-trajetoria.mjs';
 import fechamento from './slides-resumo/18-fechamento.mjs';
+import extraConcorrencia from './slides-resumo/19-extra-concorrencia.mjs';
+import extraDiferenciais from './slides-resumo/20-extra-diferenciais.mjs';
 
 /* Pitch de 3 minutos para batalha de startups:
    quem somos → problema → solução → duas frentes → revendedores → enterprise → trajetória → convite.
@@ -22,8 +24,11 @@ const sequencia=[
   enterprise,               // 20s
   enterpriseConfianca,      // 25s
   trajetoria,               // 20s
-  fechamento                // 10s
-];                          // 180s
+  fechamento,               // 10s → 180s
+  // Extras depois do fechamento, fora dos 3 minutos: só se sobrar tempo.
+  extraConcorrencia,
+  extraDiferenciais
+];
 
 // Em cada slide, a primeira nota é o tempo alvo e a segunda é a fala, em tópicos (lista) para o painel do apresentador;
 // as demais são apoio para perguntas. Os tópicos saem com "• " e viram marcadores no painel e no PDF de notas.
