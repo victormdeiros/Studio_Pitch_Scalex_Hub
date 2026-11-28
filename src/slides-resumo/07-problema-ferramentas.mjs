@@ -1,7 +1,7 @@
 // Slide 2 do pitch: o problema de mercado — operações fragmentadas em ferramentas isoladas.
 export default {
   id:'resumo-problema-ferramentas',
-  title:'Operações fragmentadas, custos multiplicados.',
+  title:'Descentralização das ferramentas = perda de tempo e dinheiro.',
   theme:'dark',
   number:'02',
   notes:[
@@ -19,7 +19,7 @@ export default {
     <div class="rpt">
       <header class="rpt-head">
         <p class="kicker rv" style="--d:0"><span class="k-line"></span><svg class="ico" aria-hidden="true"><use href="#i-grid"></use></svg>Problema de mercado</p>
-        <h2 class="rpt-title rv" style="--d:1">Operações fragmentadas, <span class="grad-text">custos multiplicados.</span></h2>
+        <h2 class="rpt-title rv" style="--d:1">Descentralização das ferramentas =<br><span class="grad-text">perda de tempo e dinheiro.</span></h2>
       </header>
 
       <div class="rpt-board rv" style="--d:2">
